@@ -93,10 +93,13 @@ repositories {
         }
     }
     // Dynamic Trees Addon Lib has no published 26.1 build yet. Until 0.3.0 is released,
-    // build the upstream `26.1` branch and drop the jar in libs/.
+    // build the `26.1` branch and drop the jar in libs/.
     flatDir {
         dir "libs"
     }
+    // Dynamic Trees is patched locally to restore the Fruit/Pod block factory hook; build the
+    // DynamicTrees 26.1 branch with :neoforge:publishToMavenLocal.
+    mavenLocal()
 }
 
 configurations {
@@ -104,7 +107,7 @@ configurations {
 }
 
 dependencies {
-    implementation "maven.modrinth:dynamictrees:${dt_version}"
+    implementation "com.dtteam.dynamictrees:dynamictrees-neoforge-${minecraft_version}:${dt_version}"
     implementation ":dtaddon_lib-neoforge-${minecraft_version}-${dtaddon_lib_version}"
     implementation "curse.maven:croptopia-415438:${croptopia_file}"
     runtimeOnly "curse.maven:epherolib-885449:${epherolib_file}"
