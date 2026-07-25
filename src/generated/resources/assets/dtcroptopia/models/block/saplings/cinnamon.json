@@ -1,8 +1,7 @@
 {
   "parent": "dynamictrees:block/smartmodel/sapling",
-  "render_type": "minecraft:cutout_mipped",
   "textures": {
-    "leaves": "croptopia:block/cinnamon_leaves",
+    "leaves": "minecraft:block/jungle_leaves",
     "log": "croptopia:block/cinnamon_log"
   }
 }

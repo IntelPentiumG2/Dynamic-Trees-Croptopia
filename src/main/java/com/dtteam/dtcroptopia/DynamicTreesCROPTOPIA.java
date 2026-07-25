@@ -7,12 +7,14 @@ import com.dtteam.dynamictrees.data.GatherDataHelper;
 import com.dtteam.dynamictrees.registry.NeoForgeRegistryHandler;
 import com.dtteam.dynamictrees.tree.family.Family;
 import com.dtteam.dynamictrees.tree.species.Species;
+import com.dtteam.dynamictrees.treepack.Resources;
+import com.dtteam.dtcroptopia.data.DTCROPTOPIAExtraLangGenerator;
+import com.dtteam.dtcroptopia.data.DTCROPTOPIAExtraModelGenerator;
 import com.dtteam.dtcroptopia.init.*;
-import net.minecraft.resources.ResourceLocation;
+import net.minecraft.resources.Identifier;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.ModContainer;
 import net.neoforged.fml.common.Mod;
-import net.neoforged.fml.event.lifecycle.FMLClientSetupEvent;
 import net.neoforged.fml.event.lifecycle.FMLConstructModEvent;
 import net.neoforged.neoforge.data.event.GatherDataEvent;
 
@@ -23,7 +25,6 @@ public class DynamicTreesCROPTOPIA {
 
     public DynamicTreesCROPTOPIA(IEventBus bus, ModContainer modContainer) {
         bus.addListener(this::commonSetup);
-        bus.addListener(this::clientSetup);
         bus.addListener(this::gatherData);
 
         DTCROPTOPIABlocks.register(bus);
@@ -34,12 +35,12 @@ public class DynamicTreesCROPTOPIA {
     private void commonSetup(final FMLConstructModEvent event) {
     }
 
-    private void clientSetup(final FMLClientSetupEvent event) {
-        DTCROPTOPIAClient.setup();
-    }
-
-    private void gatherData(final GatherDataEvent event) {
-        GatherDataHelper.gatherAllData(MOD_ID, event,
+    private void gatherData(final GatherDataEvent.Client event) {
+        // GatherDataEvent only fires for mods named in --mod, so Dynamic Trees' own listener
+        // does not run here. Flag the loaded tree pack entries for generation ourselves.
+        Resources.MANAGER.gatherData();
+        GatherDataHelper.addModelGenerator(MOD_ID, new DTCROPTOPIAExtraModelGenerator());
+        GatherDataHelper.gatherClientData(MOD_ID, event, new DTCROPTOPIAExtraLangGenerator(),
                 //SoilProperties.REGISTRY,
                 Family.REGISTRY,
                 Species.REGISTRY,
@@ -49,8 +50,8 @@ public class DynamicTreesCROPTOPIA {
         );
     }
 
-    public static ResourceLocation location(final String path) {
-        return ResourceLocation.fromNamespaceAndPath(MOD_ID, path);
+    public static Identifier location(final String path) {
+        return Identifier.fromNamespaceAndPath(MOD_ID, path);
     }
 
 }

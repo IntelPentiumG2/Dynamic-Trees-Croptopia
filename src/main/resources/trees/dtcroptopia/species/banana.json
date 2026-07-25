@@ -7,16 +7,23 @@
   "leaves_properties": "dtcroptopia:banana",
   "generate_seed": true,
   "generate_sapling": true,
-  "environment_factors" : {
+  "environment_factors": {
     "cold": 0.75,
     "dry": 0.75,
     "hot": 1.1
   },
   "seasonal_fruiting_offset": 0.5,
   "inherit_fruiting_offset_to_fruits": true,
-  "perfect_biomes": { "tags": [ "#is_jungle", "#is_overworld" ] },
+  "perfect_biomes": {
+    "tags": [
+      "#is_jungle",
+      "#is_overworld"
+    ]
+  },
   "primitive_saplings": [
-    { "sapling_block": "croptopia:banana_sapling" }
+    {
+      "sapling_block": "croptopia:banana_sapling"
+    }
   ],
   "sapling_shape": "dtaddon_lib:banana_sapling",
   "fruits": [
@@ -36,5 +43,9 @@
         "sucker_block": "dtcroptopia:banana_sucker"
       }
     }
-  ]
+  ],
+  "lang_overrides": {
+    "seed": "Banana Sucker",
+    "species": "Banana Plant"
+  }
 }

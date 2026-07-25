@@ -8,14 +8,20 @@
   "leaves_properties": "dark_oak",
   "generate_seed": true,
   "generate_sapling": true,
-  "environment_factors" : {
-
-  },
+  "environment_factors": {},
   "seasonal_fruiting_offset": 0.5,
   "inherit_fruiting_offset_to_fruits": true,
-  "perfect_biomes": { "tags": [ "#is_forest", "#is_overworld", "#forge:is_spooky" ] },
+  "perfect_biomes": {
+    "tags": [
+      "#is_forest",
+      "#is_overworld",
+      "#forge:is_spooky"
+    ]
+  },
   "primitive_saplings": [
-    { "sapling_block": "croptopia:almond_sapling" },
+    {
+      "sapling_block": "croptopia:almond_sapling"
+    },
     {
       "sapling_item": "croptopia:almond",
       "can_craft_seed_to_sapling": false,
@@ -32,5 +38,8 @@
         "fruit": "dtcroptopia:almond"
       }
     }
-  ]
+  ],
+  "lang_overrides": {
+    "seed": "Germinated Almond"
+  }
 }

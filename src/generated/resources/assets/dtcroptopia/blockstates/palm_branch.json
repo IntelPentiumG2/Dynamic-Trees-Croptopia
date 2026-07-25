@@ -1,7 +1,12 @@
 {
   "variants": {
     "": {
-      "model": "dtcroptopia:block/palm_branch"
+      "type": "dynamictrees:branch",
+      "family": "dtcroptopia:palm",
+      "textures": {
+        "bark": "minecraft:block/jungle_log",
+        "rings": "minecraft:block/jungle_log_top"
+      }
     }
   }
 }

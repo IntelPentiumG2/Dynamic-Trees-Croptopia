@@ -2,6 +2,6 @@
   "parent": "dynamictrees:item/branch",
   "textures": {
     "bark": "croptopia:block/cinnamon_log",
-    "rings": "croptopia:block/cinnamon_log_top"
+    "rings": "minecraft:block/jungle_log_top"
   }
 }

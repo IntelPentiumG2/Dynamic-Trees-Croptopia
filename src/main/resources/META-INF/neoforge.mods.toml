@@ -34,28 +34,21 @@ file="META-INF/accesstransformer.cfg"
 [[dependencies.dtcroptopia]]
     modId="dynamictrees"
     type="required"
-    versionRange="[1.6.0,)"
-    ordering="AFTER"
-    side="BOTH"
-
-[[dependencies.dtcroptopia]]
-    modId="dynamictreesplus"
-    type="optional"
-    versionRange="[1.3.1,)"
+    versionRange="[${dt_version},)"
     ordering="AFTER"
     side="BOTH"
 
 [[dependencies.dtcroptopia]]
     modId="dtaddon_lib"
     type="required"
-    versionRange="[0.2.0-BETA03,)"
+    versionRange="[0.3.0-BETA01,)"
     ordering="AFTER"
     side="BOTH"
 
 [[dependencies.dtcroptopia]]
     modId = "croptopia"
-    mandatory = true
-    versionRange = "[4.2.1,)"
+    type = "required"
+    versionRange = "[${croptopia_version},)"
     ordering = "AFTER"
     side = "BOTH"
 

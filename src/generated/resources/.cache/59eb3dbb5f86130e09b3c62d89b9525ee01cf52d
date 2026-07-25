@@ -1,4 +1,4 @@
-// 1.21.1	2026-01-24T19:05:10.840491002	Loot Tables
+// 26.1.2	2026-07-25T23:24:33.153383106	Loot Tables
 bb6507c69f546b7667c7b3fa75f77d413eba86a8 data/dtcroptopia/loot_table/blocks/almond.json
 f924fc6245e8280dbd51ee995523ec21d35526cb data/dtcroptopia/loot_table/blocks/apricot.json
 6692fbbac35b63d9ee92c2046a56e5685a304bd3 data/dtcroptopia/loot_table/blocks/avocado.json
@@ -29,9 +29,9 @@ b5e5e3f595e47b2dec915379468020a7e2408dea data/dtcroptopia/loot_table/blocks/peac
 2a623fe9995817a043e7e6abb02c961ad9ae0c7b data/dtcroptopia/loot_table/blocks/plum.json
 b281f04313d2f2de1a25968ba86cec6883a844de data/dtcroptopia/loot_table/blocks/starfruit.json
 75ff78acb58fefdcee0a5df378eeb905cc64d65c data/dtcroptopia/loot_table/blocks/walnut.json
-9afee8bfb5816abdb5d4167b53ab728f1b3e0d5a data/dtcroptopia/loot_table/trees/branches/cinnamon.json
-768c6ed7dbda7723a68ffb35af745a2c8ec4138d data/dtcroptopia/loot_table/trees/branches/dragon_fruit.json
-398f3e22a27d09286072b23fe19277e4d3aa24c9 data/dtcroptopia/loot_table/trees/branches/palm.json
+6b72eadb3e201dfe7b0e9bdfd6f4e218132d621a data/dtcroptopia/loot_table/trees/branches/cinnamon_branch.json
+f73493e7933aecf66394e961b0642c380120925f data/dtcroptopia/loot_table/trees/branches/dragon_fruit_branch.json
+5c45959f485230ca45619bc800272a82c2ea6bb1 data/dtcroptopia/loot_table/trees/branches/palm_branch.json
 05bf2f2d1e904bccb4f6ee973bdd23a9a373327f data/dtcroptopia/loot_table/trees/leaves/banana.json
 2c7d01c7835d838cdac281696582d6f4afc0a1ff data/dtcroptopia/loot_table/trees/leaves/cinnamon.json
 5ac27214d2ccd498870e79d3730c6319ad48d42b data/dtcroptopia/loot_table/trees/leaves/coconut.json

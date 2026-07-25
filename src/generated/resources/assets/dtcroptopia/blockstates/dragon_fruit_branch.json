@@ -1,7 +1,12 @@
 {
   "variants": {
     "": {
-      "model": "dtcroptopia:block/dragon_fruit_branch"
+      "type": "dynamictrees:branch",
+      "family": "dtcroptopia:dragon_fruit",
+      "textures": {
+        "bark": "minecraft:block/jungle_log",
+        "rings": "minecraft:block/jungle_log_top"
+      }
     }
   }
 }

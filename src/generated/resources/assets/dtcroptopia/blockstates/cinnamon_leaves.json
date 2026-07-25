@@ -1,7 +1,7 @@
 {
   "variants": {
     "": {
-      "model": "croptopia:block/cinnamon_leaves"
+      "model": "minecraft:block/jungle_leaves"
     }
   }
 }
