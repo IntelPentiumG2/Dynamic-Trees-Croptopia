@@ -1,7 +1,7 @@
 {
   "variants": {
     "": {
-      "model": "dtcroptopia:block/banana_leaves"
+      "model": "minecraft:block/jungle_leaves"
     }
   }
 }
