@@ -7,11 +7,13 @@
   "lowest_branch_height": 4,
   "growth_rate": 0.2,
   "leaves_properties": "dtcroptopia:dragon_fruit",
-  "environment_factors": {
-    "cold": 0.75,
-    "hot": 1.1
+  "seasonal_offsets": {
+    "fruiting": {
+      "tropical": 0.5
+    }
   },
-  "seasonal_fruiting_offset": 0.5,
+  "preferred_climate": "tropical",
+  "climate_tolerance": 0.75,
   "inherit_fruiting_offset_to_fruits": true,
   "acceptable_soils": [
     "dirt_like",

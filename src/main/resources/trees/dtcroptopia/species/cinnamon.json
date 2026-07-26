@@ -9,11 +9,8 @@
   "growth_rate": 1.8,
   "max_branch_radius": 4,
   "leaves_properties": "dtcroptopia:cinnamon",
-  "environment_factors" : {
-    "cold": 0.75,
-    "dry": 0.5,
-    "snowy": 0.3
-  },
+  "preferred_climate" : "temperate",
+  "climate_tolerance" : 0.3,
   "perfect_biomes": { "tags": [ "#is_jungle", "#is_overworld" ] },
   "primitive_sapling": "croptopia:cinnamon_sapling"
 }
